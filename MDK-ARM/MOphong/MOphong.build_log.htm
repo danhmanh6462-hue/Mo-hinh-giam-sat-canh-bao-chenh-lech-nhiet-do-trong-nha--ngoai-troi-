@@ -1,0 +1,138 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.42.0.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Nguyen Danh Manh, HAUI, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.42.0.0
+Toolchain Path:  E:\Keil C\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.23
+Assembler:       Armasm.exe V6.23
+Linker/Locator:  ArmLink.exe V6.23
+Library Manager: ArmAr.exe V6.23
+Hex Converter:   FromElf.exe V6.23
+CPU DLL:         SARMCM3.DLL V5.42.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      UL2CM3.DLL V1.164.14.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+D:\VDK\DACNDTVT\Nhom_04_DACN DTVT\Code_napchuongtrinh\MDK-ARM\Nhom4_DACNDTVT.uvprojx
+Project File Date:  12/15/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.23', folder: 'E:\Keil C\ARM\ARMCLANG\Bin'
+Build target 'MOphong'
+compiling stm32f1xx_hal_gpio_ex.c...
+../Core/Src/stm32f1xx_it.c(72): warning: passing 'char[100]' to parameter of type 'uint8_t *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+   72 |         HAL_UART_Receive_DMA(&huart1, RX, sizeof(RX));
+      |                                       ^~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(754): note: passing argument to parameter 'pData' here
+  754 | HAL_StatusTypeDef HAL_UART_Receive_DMA(UART_HandleTypeDef *huart, uint8_t *pData, uint16_t Size);
+      |                                                                            ^
+1 warning generated.
+compiling stm32f1xx_it.c...
+compiling stm32f1xx_hal.c...
+compiling stm32f1xx_hal_msp.c...
+compiling stm32f1xx_hal_rcc.c...
+compiling stm32f1xx_hal_rcc_ex.c...
+../Core/Src/main.c(241): warning: passing 'char[100]' to parameter of type 'uint8_t *' (aka 'unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  241 |     HAL_UART_Receive_DMA(&huart1, RX, sizeof(RX));
+      |                                   ^~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(754): note: passing argument to parameter 'pData' here
+  754 | HAL_StatusTypeDef HAL_UART_Receive_DMA(UART_HandleTypeDef *huart, uint8_t *pData, uint16_t Size);
+      |                                                                            ^
+../Core/Src/main.c(247): warning: passing 'char[80]' to parameter of type 'const uint8_t *' (aka 'const unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  247 |     HAL_UART_Transmit(&huart1, ATcommand, strlen(ATcommand), 1000);
+      |                                ^~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(749): note: passing argument to parameter 'pData' here
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                               ^
+../Core/Src/main.c(251): warning: passing 'char[80]' to parameter of type 'const uint8_t *' (aka 'const unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  251 |     HAL_UART_Transmit(&huart1, ATcommand, strlen(ATcommand), 1000);
+      |                                ^~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(749): note: passing argument to parameter 'pData' here
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                               ^
+../Core/Src/main.c(255): warning: passing 'char[80]' to parameter of type 'const uint8_t *' (aka 'const unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  255 |     HAL_UART_Transmit(&huart1, ATcommand, strlen(ATcommand), 1000);
+      |                                ^~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(749): note: passing argument to parameter 'pData' here
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                               ^
+../Core/Src/main.c(264): warning: passing 'char[80]' to parameter of type 'const uint8_t *' (aka 'const unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  264 |     HAL_UART_Transmit(&huart1, ATcommand, strlen(ATcommand), 1000);
+      |                                ^~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(749): note: passing argument to parameter 'pData' here
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                               ^
+../Core/Src/main.c(268): warning: passing 'char[80]' to parameter of type 'const uint8_t *' (aka 'const unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  268 |     HAL_UART_Transmit(&huart1, ATcommand, strlen(ATcommand), 1000);
+      |                                ^~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(749): note: passing argument to parameter 'pData' here
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                               ^
+../Core/Src/main.c(272): warning: passing 'char[80]' to parameter of type 'const uint8_t *' (aka 'const unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  272 |     HAL_UART_Transmit(&huart1, ATcommand, strlen(ATcommand), 1000);
+      |                                ^~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(749): note: passing argument to parameter 'pData' here
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                               ^
+../Core/Src/main.c(271): warning: 'sprintf' will always overflow; destination buffer has size 80, but format string expands to at least 84 [-Wformat-overflow]
+  271 |                 sprintf(ATcommand,"Canh bao nhiet do chenh lech, chu y khi di chuyen ra vao cua\r\nIndoor: %d\r\nOutdoor: %d",int_temp,int_temp2);
+      |                 ^
+../Core/Src/main.c(334): warning: passing 'char[80]' to parameter of type 'const uint8_t *' (aka 'const unsigned char *') converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+  334 |         HAL_UART_Transmit(&huart1, ATcommand, strlen(ATcommand), 1000);
+      |                                    ^~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc\stm32f1xx_hal_uart.h(749): note: passing argument to parameter 'pData' here
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                               ^
+9 warnings generated.
+compiling main.c...
+compiling stm32f1xx_hal_gpio.c...
+compiling stm32f1xx_hal_cortex.c...
+compiling stm32f1xx_hal_dma.c...
+compiling stm32f1xx_hal_pwr.c...
+compiling stm32f1xx_hal_flash.c...
+compiling stm32f1xx_hal_exti.c...
+compiling system_stm32f1xx.c...
+compiling stm32f1xx_hal_flash_ex.c...
+compiling stm32f1xx_hal_i2c.c...
+compiling stm32f1xx_hal_tim_ex.c...
+compiling stm32f1xx_hal_uart.c...
+compiling stm32f1xx_hal_tim.c...
+linking...
+Program Size: Code=18604 RO-data=416 RW-data=24 ZI-data=2264  
+FromELF: creating hex file...
+"MOphong\MOphong.axf" - 0 Error(s), 10 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.1.0.pack
+                ARM::CMSIS@6.1.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil::STM32F1xx_DFP@2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_MOphong
+  E:/Keil C/ARM/CMSIS/6.1.0/CMSIS/Core/Include
+  E:/Keil C/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

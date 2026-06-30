@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"mophong\startup_stm32f103xb.o"
+"mophong\main.o"
+"mophong\stm32f1xx_it.o"
+"mophong\stm32f1xx_hal_msp.o"
+"mophong\stm32f1xx_hal_gpio_ex.o"
+"mophong\stm32f1xx_hal_i2c.o"
+"mophong\stm32f1xx_hal.o"
+"mophong\stm32f1xx_hal_rcc.o"
+"mophong\stm32f1xx_hal_rcc_ex.o"
+"mophong\stm32f1xx_hal_gpio.o"
+"mophong\stm32f1xx_hal_dma.o"
+"mophong\stm32f1xx_hal_cortex.o"
+"mophong\stm32f1xx_hal_pwr.o"
+"mophong\stm32f1xx_hal_flash.o"
+"mophong\stm32f1xx_hal_flash_ex.o"
+"mophong\stm32f1xx_hal_exti.o"
+"mophong\stm32f1xx_hal_tim.o"
+"mophong\stm32f1xx_hal_tim_ex.o"
+"mophong\stm32f1xx_hal_uart.o"
+"mophong\system_stm32f1xx.o"
+--strict --scatter "MOphong\MOphong.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "MOphong.map" -o MOphong\MOphong.axf
